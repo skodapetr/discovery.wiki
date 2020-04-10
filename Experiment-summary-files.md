@@ -14,7 +14,7 @@ If a discovery is run as an experiment, then a few CSV summary files are produce
 * *used transformers count* - Number of transformers that can be applied to any discovered data sample.
 * *used in pipelines transformers count* - Number of transformers used in at least one pipeline.
 
-## discovery-dataset.csv
+## File 'discovery-dataset.csv'
 * *path* - Path to discovery folder.
 * *dataset* - IRI of a dataset.
 * *dataset sparql endpoint* - SPARQL endpoint, if available, of the dataset.
@@ -23,7 +23,7 @@ If a discovery is run as an experiment, then a few CSV summary files are produce
 * *pipelines count* - Number of pipelines discovered.
 * *applications count* - Number of applications used in discovered pipelines. This number should be smaller or equal to *pipelines count* as each application can be used in multiple pipelines.
 
-## dataset-application-discovery.csv
+## File 'dataset-application-discovery.csv'
 * *path* - Path to discovery folder.
 * *dataset* - IRI of a dataset.
 * *dataset sparql endpoint* - SPARQL endpoint, if available, of the dataset.
@@ -33,7 +33,7 @@ If a discovery is run as an experiment, then a few CSV summary files are produce
 * *application label* - Application label.
 * *pipelines count* - Number of pipelines for given discovery, dataset and application.
 
-## application-discovery.csv
+## File 'application-discovery.csv'
 * *application* - Application IRI. 
 * *discovery* - Discovery IRI.
 * *application label* - Application label.
